@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Politique de confidentialité / Privacy Policy — Ki-Fusion</title>
-  <meta name="description" content="Politique de confidentialité de Ki-Fusion (com.kifusion.fusion_app). Traitement photo 100% local sur l'appareil.">
+  <meta name="description" content="Politique de confidentialité officielle de Ki-Fusion (com.kifusion.fusion_app). Traitement photo 100 % local sur votre appareil, zéro serveur photo.">
+  <link rel="canonical" href="https://vince427.github.io/kifusion-site/privacy.html">
   <meta name="theme-color" content="#0d0b18">
   <link rel="icon" type="image/png" href="./assets/icon.png">
   <link rel="stylesheet" href="./styles.css">
@@ -13,16 +14,22 @@
   <header>
     <div class="shell nav">
       <a class="brand" href="./">
-        <img src="./assets/icon.png" alt="Ki-Fusion">
+        <img src="./assets/icon.png" alt="Ki-Fusion logo" width="38" height="38">
         <span>Ki-Fusion</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main navigation">
         <a href="./" data-i18n="navHome">Accueil</a>
+        <a href="./#studio" data-i18n="navStudio">Studio Live</a>
         <a class="active" href="./privacy.html" data-i18n="navPrivacy">Confidentialité</a>
       </nav>
-      <div class="lang-switch" aria-label="Language">
+      <div class="lang-bar" role="group" aria-label="Language selector">
         <button type="button" data-lang="fr">FR</button>
         <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="de">DE</button>
+        <button type="button" data-lang="it">IT</button>
+        <button type="button" data-lang="pt">PT</button>
+        <button type="button" data-lang="ja">日本語</button>
       </div>
     </div>
   </header>
@@ -31,98 +38,122 @@
     <article class="privacy-article" data-lang-block="fr">
       <h1>Politique de confidentialité — Ki-Fusion</h1>
       <p><strong>Application :</strong> Ki-Fusion (<code>com.kifusion.fusion_app</code>)<br>
-      <strong>Dernière mise à jour :</strong> 22 novembre 2026</p>
+      <strong>Dernière mise à jour :</strong> 23 décembre 2026</p>
 
       <p class="privacy-highlight">
-        <strong>Principe clé :</strong> Ki-Fusion effectue 100 % de la détection de visage, du détourage, du montage photo et du filtre Manga localement sur votre téléphone. Vos photos ne sont jamais envoyées vers un serveur Ki-Fusion ou un serveur tiers.
+        <strong>Engagement fondamental :</strong> Ki-Fusion exécute 100 % de la détection de visage, du détourage de silhouette, du morphing facial et du filtre Style Manga localement sur votre appareil. Vos photographies ne sont jamais envoyées vers un serveur Ki-Fusion ni vers un serveur tiers.
       </p>
 
-      <h2>1. Traitement local des photos et du visage</h2>
+      <h2>1. Traitement 100 % local des photographies et du visage</h2>
       <ul>
-        <li>Lorsque vous prenez une photo ou sélectionnez une image depuis votre galerie, l'image reste uniquement dans la mémoire locale de votre appareil.</li>
-        <li>La détection des points du visage (Google ML Kit Face Mesh, `android.media.FaceDetector`), la segmentation du sujet (Google ML Kit Selfie Segmentation) et le filtre CartoonGAN (TensorFlow Lite) s'exécutent intégralement hors-ligne sur votre appareil.</li>
-        <li>Aucune donnée biométrique ni photographie n'est collectée, vendue ou transmise à un serveur distant.</li>
+        <li>Lorsque vous prenez un selfie ou choisissez une photo depuis votre galerie, l’image est traitée uniquement dans la mémoire locale de votre appareil.</li>
+        <li>Sur Android, la détection des points du visage (Google ML Kit Face Mesh 468 points, <code>android.media.FaceDetector</code>), la segmentation de la silhouette (Google ML Kit Selfie Segmentation) et le filtre CartoonGAN (TensorFlow Lite) fonctionnent intégralement hors-ligne sur votre appareil.</li>
+        <li>Un fichier temporaire éphémère peut être écrit dans le dossier cache privé de l’application pendant quelques millisecondes pour alimenter ML Kit, puis est immédiatement supprimé dans un bloc <code>finally</code>.</li>
+        <li>Dans la version d’aperçu Web, les fichiers modèles open-source MediaPipe Tasks Vision (WASM) sont téléchargés côté navigateur depuis les CDN publics (jsDelivr / unpkg / Google Storage) pour exécuter la détection localement dans votre navigateur : vos images ne quittent jamais votre navigateur.</li>
+        <li>Aucune donnée biométrique, empreinte faciale ni photographie n’est collectée, vendue ou transmise à distance.</li>
       </ul>
 
-      <h2>2. Stockage local sur l'appareil</h2>
+      <h2>2. Stockage local et désactivation de la sauvegarde cloud</h2>
       <ul>
-        <li>Les fusions enregistrées volontairement dans le <strong>Panthéon des Fusions</strong>, les préférences audio et les compteurs locaux sont stockés uniquement sur votre téléphone via Android <code>SharedPreferences</code>.</li>
-        <li>Vous pouvez supprimer une fusion à tout moment dans l'application ou effacer toutes les données en désinstallant l'application.</li>
+        <li>Les fusions que vous choisissez d’enregistrer dans le <strong>Panthéon des Fusions</strong> (miniatures 160×160 JPEG), vos préférences sonores, la langue choisie et vos compteurs locaux sont stockés exclusivement sur votre appareil via <code>SharedPreferences</code> (ou <code>localStorage</code> sur Web).</li>
+        <li>La sauvegarde automatique Android vers Google Drive est explicitement désactivée (<code>android:allowBackup="false"</code>) afin qu’aucune miniature de visage ne quitte votre téléphone.</li>
+        <li>Vous pouvez supprimer chaque fusion depuis le Panthéon (avec confirmation) ou effacer toutes les données en désinstallant l’application.</li>
       </ul>
 
       <h2>3. Partage volontaire</h2>
-      <p>Si vous appuyez sur <strong>Partager Carte 9:16</strong>, l'application génère l'image localement et ouvre la feuille de partage système Android. Rien n'est publié sans votre action explicite.</p>
+      <p>Lorsque vous appuyez sur <strong>Partager Carte 9:16</strong>, l’application génère l’image localement (1080×1920 PNG) et ouvre la feuille de partage système Android (ou télécharge le fichier localement sur navigateur). Aucun contenu n’est partagé sans votre action explicite.</p>
 
-      <h2>4. Publicité (Google AdMob) et consentement UMP</h2>
-      <p>Ki-Fusion affiche des bannières, interstitiels et vidéos récompensées optionnelles via <strong>Google AdMob</strong>. Dans l'Espace économique européen et les régions concernées, le SDK Google User Messaging Platform (UMP) demande votre choix de consentement avant le chargement des annonces.</p>
-      <p>Google Mobile Ads peut collecter ou traiter des identifiants techniques (adresse IP, identifiant publicitaire Android, identifiant App Set, interactions publicitaires et diagnostics) conformément aux règles de Google :</p>
+      <h2>4. Publicité (Google AdMob) &amp; Consentement UMP (RGPD)</h2>
+      <p>L’application Android Ki-Fusion affiche des bannières, des interstitiels plafonnés en fréquence et des vidéos récompensées optionnelles via <strong>Google AdMob</strong>. Dans l’Espace économique européen (EEE), au Royaume-Uni et en Suisse, le SDK <strong>Google User Messaging Platform (UMP)</strong> recueille votre choix de consentement avant toute requête publicitaire.</p>
+      <p>Lorsque la réglementation l’exige, un bouton <strong>Préférences de confidentialité</strong> est accessible directement dans la barre supérieure de l’écran d’accueil pour modifier ou révoquer votre consentement à tout moment.</p>
+      <p>Google Mobile Ads peut traiter des identifiants techniques (adresse IP, identifiant publicitaire Android <code>AD_ID</code> / Privacy Sandbox, identifiant App Set, interactions publicitaires et diagnostics) conformément aux politiques de Google :</p>
       <ul>
-        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
-        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Règles de confidentialité Google</a></li>
+        <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Règles publicitaires Google</a></li>
       </ul>
 
-      <h2>5. Autorisations Android</h2>
+      <h2>5. Autorisations Android minimales</h2>
       <ul>
-        <li><strong>Appareil photo / Sélecteur photo système :</strong> utilisé uniquement lorsque vous choisissez de prendre un selfie ou d'importer une image.</li>
-        <li><strong>Internet / État réseau (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) :</strong> utilisé uniquement pour charger les annonces Google AdMob. La création et la fusion des photos fonctionnent intégralement hors-ligne.</li>
+        <li><strong>Appareil photo / Sélecteur photo système :</strong> déclenché uniquement lorsque vous appuyez sur Selfie ou Galerie.</li>
+        <li><strong>Internet / État réseau (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>) :</strong> utilisé uniquement pour Google AdMob et UMP. La création de fusions fonctionne intégralement hors-ligne.</li>
+        <li><strong>Vibreur (<code>VIBRATE</code>) :</strong> retour haptique léger pendant la Danse de Fusion et les combats Clash.</li>
+        <li>Les autorisations legacy non nécessaires (<code>READ_PHONE_STATE</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>) sont explicitement supprimées du manifeste Android.</li>
       </ul>
 
-      <h2>6. Public concerné</h2>
-      <p>Ki-Fusion est une application humoristique destinée aux adolescents et adultes (13 ans et plus). Elle ne cible pas les enfants de moins de 13 ans.</p>
+      <h2>6. Vos droits (RGPD / UK GDPR / CCPA)</h2>
+      <p>Comme Ki-Fusion ne stocke aucune photo ni donnée personnelle sur des serveurs distants, vous conservez un contrôle direct et total sur vos données directement sur votre appareil. Pour les données publicitaires traitées par Google AdMob, vous pouvez gérer vos préférences via le bouton de confidentialité dans l’application ou les paramètres publicitaires Android de votre appareil.</p>
 
-      <h2>7. Contact</h2>
-      <p>Pour toute question concernant la confidentialité ou vos données, vous pouvez contacter le développeur via l'adresse e-mail de support affichée sur la fiche Google Play Store de Ki-Fusion.</p>
+      <h2>7. Public visé</h2>
+      <p>Ki-Fusion est une application humoristique destinée aux adolescents et adultes (13 ans et plus). Elle ne vise pas les enfants de moins de 13 ans.</p>
+
+      <h2>8. Contact développeur</h2>
+      <p>Pour toute question relative à la confidentialité, contactez le développeur via la page <a href="https://github.com/Vince427/kifusion-site/issues" target="_blank" rel="noopener noreferrer">GitHub Support</a> ou l’adresse e-mail de support affichée sur la fiche Google Play Store de Ki-Fusion (<code>com.kifusion.fusion_app</code>).</p>
     </article>
 
     <article class="privacy-article" data-lang-block="en" hidden>
       <h1>Privacy Policy — Ki-Fusion</h1>
       <p><strong>Application:</strong> Ki-Fusion (<code>com.kifusion.fusion_app</code>)<br>
-      <strong>Last updated:</strong> November 22, 2026</p>
+      <strong>Last updated:</strong> December 23, 2026</p>
 
       <p class="privacy-highlight">
-        <strong>Core commitment:</strong> Ki-Fusion performs 100% of face detection, background segmentation, photo blending, and Manga styling locally on your phone. Your photos are never uploaded to any Ki-Fusion or third-party server.
+        <strong>Core commitment:</strong> Ki-Fusion executes 100% of face detection, background silhouette segmentation, facial morphing, and Manga styling locally on your device. Your photographs are never uploaded to any Ki-Fusion server or third-party server.
       </p>
 
-      <h2>1. On-Device Photo &amp; Face Processing</h2>
+      <h2>1. 100% On-Device Photo &amp; Face Processing</h2>
       <ul>
-        <li>When you capture a selfie or select a photo from your gallery, the image remains strictly in your device's local memory.</li>
-        <li>Facial landmark detection (Google ML Kit Face Mesh, <code>android.media.FaceDetector</code>), person cutout (Google ML Kit Selfie Segmentation), and the CartoonGAN filter (TensorFlow Lite) execute entirely offline on-device.</li>
-        <li>No biometric templates or photographs are collected, sold, or transmitted to remote servers.</li>
+        <li>When you take a selfie or choose a photo from your gallery, the image is processed strictly inside your device’s local memory.</li>
+        <li>On Android, facial landmark detection (Google ML Kit Face Mesh 468 points, <code>android.media.FaceDetector</code>), person cutout (Google ML Kit Selfie Segmentation), and the White-box CartoonGAN stylizer (TensorFlow Lite) run completely offline on-device.</li>
+        <li>An ephemeral temporary file may be written to the app’s private cache directory for milliseconds to invoke ML Kit and is deleted immediately inside a <code>finally</code> block.</li>
+        <li>In the Web preview build, open-source MediaPipe Tasks Vision (WASM) model files are fetched by your browser from public CDNs (jsDelivr / unpkg / Google Storage) so detection runs locally inside your browser: your images never leave your browser.</li>
+        <li>No biometric templates or photographs are collected, sold, or transmitted remotely.</li>
       </ul>
 
-      <h2>2. Local Device Storage</h2>
+      <h2>2. Local Device Storage &amp; Cloud Backup Disabled</h2>
       <ul>
-        <li>Fusions you choose to save in the <strong>Hall of Fusions</strong>, audio settings, and local counters are stored solely on your device using Android <code>SharedPreferences</code>.</li>
-        <li>You can delete any saved fusion inside the app or remove all stored data by uninstalling the app.</li>
+        <li>Fusions you choose to save in the <strong>Hall of Fusions</strong> (160×160 JPEG thumbnails), audio preferences, chosen language, and local counters are stored solely on your device via <code>SharedPreferences</code> (or browser <code>localStorage</code>).</li>
+        <li>Android automatic cloud backup to Google Drive is explicitly disabled (<code>android:allowBackup="false"</code>) so face thumbnails never leave your phone.</li>
+        <li>You can delete any saved fusion inside the Hall (with confirmation) or clear all stored data by uninstalling the app.</li>
       </ul>
 
       <h2>3. User-Initiated Sharing</h2>
-      <p>When you tap <strong>Share 9:16 Card</strong>, the card image is rendered locally and passed to the Android system share sheet. Nothing is shared without your explicit action.</p>
+      <p>When you tap <strong>Share 9:16 Card</strong>, the 1080×1920 PNG card is rendered locally and passed to the Android system share sheet (or downloaded locally in your web browser). Nothing is shared without your explicit action.</p>
 
-      <h2>4. Advertising (Google AdMob) &amp; UMP Consent</h2>
-      <p>Ki-Fusion displays banner, frequency-capped interstitial, and optional rewarded ads via <strong>Google AdMob</strong>. In applicable regions such as the EEA, Google's User Messaging Platform (UMP) requests your consent choice before loading ads.</p>
-      <p>Google Mobile Ads may collect or process technical identifiers (such as IP address, Android Advertising ID, App Set ID, ad interactions, and diagnostics) in accordance with Google's policies:</p>
+      <h2>4. Advertising (Google AdMob) &amp; UMP Consent (GDPR)</h2>
+      <p>The Ki-Fusion Android app displays banner, frequency-capped interstitial, and optional rewarded ads via <strong>Google AdMob</strong>. In the EEA, UK, and Switzerland, the <strong>Google User Messaging Platform (UMP)</strong> SDK collects your consent preference before requesting ads.</p>
+      <p>Where required by law, an in-app <strong>Ad Privacy Settings</strong> button is shown directly in the Home top bar so you can review or withdraw your consent at any time.</p>
+      <p>Google Mobile Ads may process technical identifiers (IP address, Android Advertising ID <code>AD_ID</code> / Privacy Sandbox, App Set ID, ad interactions, and diagnostics) under Google’s policies:</p>
       <ul>
         <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
         <li><a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a></li>
       </ul>
 
-      <h2>5. Android Permissions</h2>
+      <h2>5. Minimal Android Permissions</h2>
       <ul>
-        <li><strong>Camera / System Photo Picker:</strong> triggered only when you tap Selfie or Gallery to pick a portrait.</li>
-        <li><strong>Internet / Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used exclusively to fetch Google AdMob ads. All photo fusion features work offline.</li>
+        <li><strong>Camera / System Photo Picker:</strong> triggered only when you tap Selfie or Gallery.</li>
+        <li><strong>Internet / Network State (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> used exclusively for Google AdMob and UMP consent. All photo fusion features work offline.</li>
+        <li><strong>Vibration (<code>VIBRATE</code>):</strong> light haptic feedback during the Fusion Dance and Clash Arena.</li>
+        <li>Unnecessary legacy permissions (<code>READ_PHONE_STATE</code>, <code>READ_EXTERNAL_STORAGE</code>, <code>WRITE_EXTERNAL_STORAGE</code>) are explicitly stripped from the Android manifest.</li>
       </ul>
 
-      <h2>6. Audience</h2>
+      <h2>6. Your Rights (GDPR / UK GDPR / CCPA)</h2>
+      <p>Because Ki-Fusion stores zero photos or personal accounts on remote servers, you retain direct control over all local data on your device. For advertising data processed by Google AdMob, manage your preferences anytime via the in-app Ad Privacy Settings button or your Android device’s Ads settings.</p>
+
+      <h2>7. Audience</h2>
       <p>Ki-Fusion is a comedic entertainment app intended for teens and adults (13+). It is not directed at children under 13.</p>
 
-      <h2>7. Contact</h2>
-      <p>For any privacy questions, please contact the developer via the support email address listed on the Ki-Fusion Google Play Store page.</p>
+      <h2>8. Developer Contact</h2>
+      <p>For any privacy inquiries, contact the developer via <a href="https://github.com/Vince427/kifusion-site/issues" target="_blank" rel="noopener noreferrer">GitHub Support</a> or the support email address listed on the Ki-Fusion Google Play Store page (<code>com.kifusion.fusion_app</code>).</p>
     </article>
   </main>
 
   <footer>
-    <div class="shell" data-i18n="footerCopy">Ki-Fusion (com.kifusion.fusion_app) — Traitement photo 100 % local.</div>
+    <div class="shell footer-inner">
+      <span data-i18n="footerCopy">Ki-Fusion (com.kifusion.fusion_app) — 100% on-device photo fusion studio.</span>
+      <div class="footer-links">
+        <a href="./" data-i18n="navHome">Accueil</a>
+        <a href="./app-ads.txt">app-ads.txt</a>
+      </div>
+    </div>
   </footer>
   <script src="./site.js"></script>
 </body>

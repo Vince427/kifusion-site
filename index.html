@@ -3,121 +3,307 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ki-Fusion — Fusion Photo Shonen 100 % Locale</title>
-  <meta name="description" content="Fusionne les visages de tes amis en mode shonen avec Ki-Fusion : danse de synchronisation, 4 modes hilarants, filtre Manga IA et cartes collector 9:16 100% en local.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Ki-Fusion — Fusion Photo Shonen 100 % Locale">
-  <meta property="og:description" content="Prends 2 photos, réussis la danse de fusion et libère un guerrier absurde. Zéro serveur, 100 % local.">
-  <meta property="og:image" content="https://vince427.github.io/kifusion-site/assets/icon.png">
-  <meta property="og:url" content="https://vince427.github.io/kifusion-site/">
+  <title>Ki-Fusion — Studio de Fusion Photo Shonen 100 % Local</title>
+  <meta name="description" content="Fusionne 2 visages en guerriers Shonen avec Ki-Fusion : maillage IA 468 points, auras VFX anime, filtre Manga IA, cartes collector 9:16 et Arène de Clash — 100 % local sur ton appareil.">
+  <link rel="canonical" href="https://vince427.github.io/kifusion-site/">
   <meta name="theme-color" content="#0d0b18">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ki-Fusion — Studio de Fusion Photo Shonen 100 % Local">
+  <meta property="og:description" content="Maillage facial IA 468 points, 4 modes hilarants, auras anime VFX, cartes collector 9:16 et Arène de Clash. Zéro serveur, 100 % local.">
+  <meta property="og:image" content="https://vince427.github.io/kifusion-site/assets/og_preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://vince427.github.io/kifusion-site/">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ki-Fusion — 100% On-Device Shonen Photo Fusion">
+  <meta name="twitter:description" content="468-pt AI face mesh, anime VFX auras, Manga AI filter, 9:16 collector cards & Clash Arena. Zero servers.">
+  <meta name="twitter:image" content="https://vince427.github.io/kifusion-site/assets/og_preview.png">
+
   <link rel="icon" type="image/png" href="./assets/icon.png">
   <link rel="apple-touch-icon" href="./assets/icon.png">
   <link rel="stylesheet" href="./styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MobileApplication",
+    "name": "Ki-Fusion",
+    "operatingSystem": "Android",
+    "applicationCategory": "EntertainmentApplication",
+    "inLanguage": ["fr", "en", "es", "de", "it", "pt", "ja"],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "EUR"
+    },
+    "url": "https://vince427.github.io/kifusion-site/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.kifusion.fusion_app",
+    "image": "https://vince427.github.io/kifusion-site/assets/icon.png",
+    "description": "100% on-device Shonen photo fusion studio with 468-point face mesh, anime VFX auras, Manga AI filter, 9:16 collector cards, and 3-round Clash Arena."
+  }
+  </script>
 </head>
 <body>
   <header>
     <div class="shell nav">
       <a class="brand" href="./">
-        <img src="./assets/icon.png" alt="Ki-Fusion">
+        <img src="./assets/icon.png" alt="Ki-Fusion logo" width="38" height="38">
         <span>Ki-Fusion</span>
       </a>
-      <nav class="nav-links">
+      <nav class="nav-links" aria-label="Main navigation">
         <a class="active" href="./" data-i18n="navHome">Accueil</a>
+        <a href="#studio" data-i18n="navStudio">Studio Live</a>
         <a href="#modes" data-i18n="navModes">4 Modes</a>
+        <a href="#how" data-i18n="navHow">Comment ça marche</a>
         <a href="./privacy.html" data-i18n="navPrivacy">Confidentialité</a>
-        <a href="https://play.google.com/store/apps/details?id=com.kifusion.fusion_app" target="_blank" rel="noopener noreferrer" data-i18n="navPlayStore">Google Play</a>
       </nav>
-      <div class="lang-switch" aria-label="Language">
+      <div class="lang-bar" role="group" aria-label="Language selector">
         <button type="button" data-lang="fr">FR</button>
         <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="de">DE</button>
+        <button type="button" data-lang="it">IT</button>
+        <button type="button" data-lang="pt">PT</button>
+        <button type="button" data-lang="ja">日本語</button>
       </div>
     </div>
   </header>
 
   <main>
     <section class="hero shell">
-      <span class="kicker" data-i18n="heroKicker">⚡ 100 % Local sur ton téléphone · Zéro serveur</span>
-      <h1 data-i18n="heroTitle">Ki-Fusion</h1>
-      <p class="hero-copy" data-i18n="heroCopy">Prends deux photos, réussis le rituel « FUUU... SION... HA ! » et libère un guerrier complètement absurde avec sa carte collector et ses attaques spéciales.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.kifusion.fusion_app" target="_blank" rel="noopener noreferrer" data-i18n="ctaDownload">Bientôt sur Google Play</a>
-        <a class="btn btn-secondary" href="./privacy.html" data-i18n="ctaPrivacy">Politique de confidentialité</a>
+      <div class="hero-grid">
+        <div>
+          <span class="kicker" data-i18n="heroKicker">⚡ 100 % Local sur ton appareil · Zéro serveur · 7 langues</span>
+          <h1 data-i18n="heroTitle">Fusionne 2 visages en légende Shonen.</h1>
+          <p class="hero-copy" data-i18n="heroCopy">
+            Maillage facial IA 468 points, éclairage multi-bandes, auras anime VFX, filtre Manga IA et Arène de Clash tactique en 3 manches — sans jamais envoyer une seule photo sur Internet.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.kifusion.fusion_app" target="_blank" rel="noopener noreferrer" data-i18n="ctaPlay">Google Play (Android)</a>
+            <a class="btn btn-secondary" href="#studio" data-i18n="ctaTryStudio">Tester le Studio Live</a>
+            <a class="btn btn-ghost" href="./privacy.html" data-i18n="ctaPrivacy">Confidentialité</a>
+          </div>
+          <div class="trust-strip">
+            <span class="trust-pill"><strong>✓</strong> <span data-i18n="trustLocal">Zéro upload cloud</span></span>
+            <span class="trust-pill"><strong>✓</strong> <span data-i18n="trustMesh">Face Mesh 468 pts + Détourage</span></span>
+            <span class="trust-pill"><strong>✓</strong> <span data-i18n="trustLangs">FR · EN · ES · DE · IT · PT · JA</span></span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Ki-Fusion Collector Card Preview">
+          <div class="hero-card-top">
+            <span class="badge badge-gold" data-i18n="rarityUr">UR COSMIQUE</span>
+            <span class="badge badge-cyan" data-i18n="heroSync">SYNCHRO 96 %</span>
+          </div>
+          <div class="hero-portrait-wrap">
+            <img src="./assets/fusion_chimera.png" alt="Kenji + Lucas Chimère Sacrée Or Guerrier" width="480" height="480">
+          </div>
+          <div class="hero-mini-duo">
+            <div class="hero-mini-avatars">
+              <img src="./assets/demo_a.jpg" alt="Kenji" width="36" height="36">
+              <span aria-hidden="true">+</span>
+              <img src="./assets/demo_b.jpg" alt="Lucas" width="36" height="36">
+            </div>
+            <div class="scouter-readout">
+              <small data-i18n="scouterLabel">PUISSANCE SCOUTER</small>
+              <strong data-i18n="heroPower">PLUS DE 9 000 ! (14 820)</strong>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="studio" class="section shell">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="studioTitle">Studio Interactif Avant / Après</h2>
+        <p class="section-sub" data-i18n="studioSub">Glisse le curseur pour comparer les portraits originaux et les vrais rendus générés par le moteur v1.1 de Ki-Fusion.</p>
+      </div>
+
+      <div class="studio-shell">
+        <div>
+          <div class="compare-stage" id="compareStage">
+            <img id="studioAfterImg" class="compare-after" src="./assets/fusion_chimera.png" alt="Ki-Fusion result" width="480" height="480">
+            <div class="compare-before" id="compareBefore">
+              <img id="studioOrigA" src="./assets/demo_a.jpg" alt="Fighter A" width="240" height="480">
+              <img id="studioOrigB" src="./assets/demo_b.jpg" alt="Fighter B" width="240" height="480">
+            </div>
+            <div class="compare-divider" id="compareDivider">
+              <div class="compare-knob" aria-hidden="true">↔</div>
+            </div>
+            <span class="compare-tag compare-tag-left" data-i18n="tagOriginals">Originaux A | B</span>
+            <span class="compare-tag compare-tag-right" data-i18n="tagFused">Fusion v1.1</span>
+          </div>
+          <div class="slider-control">
+            <label for="compareRange" data-i18n="sliderLabel">Comparer A|B ↔ Fusion</label>
+            <input id="compareRange" type="range" min="0" max="100" value="35" aria-label="Before and after split slider">
+          </div>
+        </div>
+
+        <div class="studio-controls">
+          <div>
+            <div class="control-group-label" data-i18n="ctrlDuo">Duo Studio</div>
+            <div class="chip-row" id="duoChips">
+              <button type="button" class="chip active" data-duo="kenji_lucas">Kenji + Lucas</button>
+              <button type="button" class="chip" data-duo="maya_enzo">Maya + Enzo</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="control-group-label" data-i18n="ctrlMode">Mode de Fusion</div>
+            <div class="chip-row" id="modeChips">
+              <button type="button" class="chip active" data-mode="chimera" data-i18n="modeChimera">Chimère Sacrée</button>
+              <button type="button" class="chip" data-mode="split" data-i18n="modeSplit">Split 50/50</button>
+              <button type="button" class="chip" data-mode="chubby" data-i18n="modeChubby">Ratée : Bouboule</button>
+              <button type="button" class="chip" data-mode="skinny" data-i18n="modeSkinny">Ratée : Squelette</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="control-group-label" data-i18n="ctrlAura">Aura VFX Anime</div>
+            <div class="chip-row" id="auraChips">
+              <button type="button" class="chip active" data-aura="gold"><span class="swatch" style="background:#ffd600"></span><span data-i18n="auraGold">Or Guerrier</span></button>
+              <button type="button" class="chip" data-aura="ultra"><span class="swatch" style="background:#00e5ff"></span><span data-i18n="auraUltra">Bleu Ultra</span></button>
+              <button type="button" class="chip" data-aura="kaio"><span class="swatch" style="background:#ff2d55"></span><span data-i18n="auraKaio">Rouge Kaio</span></button>
+              <button type="button" class="chip" data-aura="emerald"><span class="swatch" style="background:#39ff14"></span><span data-i18n="auraEmerald">Vert Légende</span></button>
+            </div>
+          </div>
+
+          <div>
+            <div class="control-group-label" data-i18n="ctrlFx">Effets Spéciaux</div>
+            <div class="chip-row">
+              <button type="button" class="chip" id="mangaToggle" data-i18n="fxManga">Style Manga (IA)</button>
+              <button type="button" class="chip" id="scouterToggle" data-i18n="fxScouter">Manga + Viseur Scouter</button>
+            </div>
+          </div>
+
+          <div class="studio-scouter-card">
+            <div class="studio-card-head">
+              <h3 class="studio-fused-name" id="studioName">KENLUC</h3>
+              <div>
+                <span class="badge badge-gold" id="studioRarity">UR COSMIQUE</span>
+                <span class="badge badge-cyan" id="studioArch">Artilleur de Ki</span>
+              </div>
+            </div>
+            <div class="studio-power-pill" id="studioPower">PUISSANCE SCOUTER : PLUS DE 9 000 ! (14 820)</div>
+            <div class="stat-grid">
+              <div class="stat-item">
+                <div class="stat-item-head"><span data-i18n="statCharisma">Charisme</span><span id="valChar">91</span></div>
+                <div class="stat-track"><div class="stat-fill" id="barChar" style="width:91%;background:#ffd600"></div></div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-item-head"><span data-i18n="statKi">Maîtrise Ki</span><span id="valKi">96</span></div>
+                <div class="stat-track"><div class="stat-fill" id="barKi" style="width:96%;background:#00e5ff"></div></div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-item-head"><span data-i18n="statHunger">Appétit</span><span id="valHunger">84</span></div>
+                <div class="stat-track"><div class="stat-fill" id="barHunger" style="width:84%;background:#ff6b00"></div></div>
+              </div>
+              <div class="stat-item">
+                <div class="stat-item-head"><span data-i18n="statNap">Sieste</span><span id="valNap">58</span></div>
+                <div class="stat-track"><div class="stat-fill" id="barNap" style="width:58%;background:#9d4edd"></div></div>
+              </div>
+            </div>
+            <div class="lore-box">
+              <strong id="studioAttackTitle">⚡ Rayon Kiko-Frigo</strong>
+              <span id="studioAttackDesc">Déclenche un faisceau d'énergie qui ouvre tous les frigos dans un rayon de 500m.</span>
+            </div>
+            <div class="lore-box weakness">
+              <strong data-i18n="weaknessLabel">Faiblesse Critique</strong>
+              <span id="studioWeakness">Ne peut pas résister à une promo -50% sur les nuggets.</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
     <section id="modes" class="section shell">
-      <h2 class="section-title" data-i18n="modesTitle">4 modes de fusion hilarants</h2>
-      <p class="section-sub" data-i18n="modesSub">Pas de simple fondu flou : alignement facial local, greffe de traits, déformations comiques et filtre Style Manga par IA embarquée.</p>
-
-      <div class="showcase-formula">
-        <div class="source-chip">
-          <img src="./assets/demo_a.jpg" alt="Combattant A">
-          <span data-i18n="fighterA">Combattant A</span>
-        </div>
-        <span class="plus-sign">+</span>
-        <div class="source-chip">
-          <img src="./assets/demo_b.jpg" alt="Combattant B">
-          <span data-i18n="fighterB">Combattant B</span>
-        </div>
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="modesTitle">4 Modes de Fusion Véritables</h2>
+        <p class="section-sub" data-i18n="modesSub">Maillage triangulaire sans pliure, ré-éclairage YCbCr protégé et détourage d'aura en temps réel.</p>
       </div>
-
       <div class="grid-4">
         <article class="card mode-card">
-          <img src="./assets/fusion_chimera.png" alt="Chimère Sacrée">
-          <span class="badge badge-gold" data-i18n="mode1Badge">Danse réussie</span>
-          <h3 data-i18n="mode1Title">Chimère Sacrée</h3>
-          <p data-i18n="mode1Desc">Conserve la tête d'un ami et greffe les yeux et le sourire de l'autre avec ajustement de teinte + cheveux dorés.</p>
+          <img src="./assets/fusion_chimera.png" alt="Chimère Sacrée" loading="lazy" width="480" height="480">
+          <span class="badge badge-gold" data-i18n="m1Badge">Danse réussie</span>
+          <h3 data-i18n="modeChimera">Chimère Sacrée</h3>
+          <p data-i18n="m1Desc">Aligne et déforme 42 triangles faciaux pour greffer yeux, nez et sourire sur le visage hôte avec éclairage naturel et aura VFX.</p>
         </article>
-
         <article class="card mode-card">
-          <img src="./assets/fusion_split.png" alt="Split Énergétique">
-          <span class="badge badge-cyan" data-i18n="mode2Badge">Boucles Mystiques</span>
-          <h3 data-i18n="mode2Title">Split Énergétique</h3>
-          <p data-i18n="mode2Desc">Fusion moitié-moitié gauche/droite séparée par un éclair de Ki lumineux.</p>
+          <img src="./assets/fusion_split.png" alt="Split Mystique 50/50" loading="lazy" width="480" height="480">
+          <span class="badge badge-cyan" data-i18n="m2Badge">Split 50/50</span>
+          <h3 data-i18n="modeSplit">Split Mystique</h3>
+          <p data-i18n="m2Desc">Moitié gauche A / moitié droite B alignées au millimètre le long d'une faille d'énergie dorée.</p>
         </article>
-
         <article class="card mode-card">
-          <img src="./assets/fusion_chubby.png" alt="Ratée Bouboule">
-          <span class="badge badge-pink" data-i18n="mode3Badge">Danse ratée</span>
-          <h3 data-i18n="mode3Title">Ratée : Bouboule</h3>
-          <p data-i18n="mode3Desc">Joues gonflées, double menton, regard louche et goutte de sueur quand le timing dérape.</p>
+          <img src="./assets/fusion_chubby.png" alt="Ratée Bouboule" loading="lazy" width="480" height="480">
+          <span class="badge badge-pink" data-i18n="m3Badge">Synchro &lt; 50 %</span>
+          <h3 data-i18n="modeChubby">Ratée : Bouboule</h3>
+          <p data-i18n="m3Desc">Joues gonflées, rougissement manga et goutte de sueur comique dès que le timing de la danse dérape.</p>
         </article>
-
         <article class="card mode-card">
-          <img src="./assets/fusion_skinny.png" alt="Ratée Squelette">
-          <span class="badge badge-pink" data-i18n="mode4Badge">Danse ratée</span>
-          <h3 data-i18n="mode4Title">Ratée : Squelette</h3>
-          <p data-i18n="mode4Desc">Joues creusées et yeux écarquillés façon caricature manga catastrophique.</p>
+          <img src="./assets/fusion_skinny.png" alt="Ratée Squelette" loading="lazy" width="480" height="480">
+          <span class="badge badge-pink" data-i18n="m4Badge">Synchro &lt; 50 %</span>
+          <h3 data-i18n="modeSkinny">Ratée : Squelette</h3>
+          <p data-i18n="m4Desc">Joues creusées et yeux écarquillés façon caricature manga catastrophique avec fumée d'échec.</p>
         </article>
       </div>
     </section>
 
-    <section class="section shell">
-      <h2 class="section-title" data-i18n="featuresTitle">Conçu pour rigoler en soirée</h2>
+    <section id="how" class="section shell">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="howTitle">Comment ça marche en 3 étapes</h2>
+        <p class="section-sub" data-i18n="howSub">Conçu pour des fous rires immédiats entre amis, hors-ligne et sans compte.</p>
+      </div>
       <div class="grid-3">
         <article class="card">
-          <h3 data-i18n="feat1Title">🔒 Photos 100 % privées</h3>
-          <p data-i18n="feat1Desc">Aucun envoi vers un serveur externe. La détection du visage (ML Kit), le détourage d'aura et le filtre Manga TFLite tournent directement sur ton téléphone.</p>
+          <span class="step-num">1</span>
+          <h3 data-i18n="step1Title">Choisis 2 combattants</h3>
+          <p data-i18n="step1Desc">Prends 2 selfies, importe depuis ta galerie ou teste nos portraits studio intégrés. Le Face Mesh 468 points détecte automatiquement yeux, nez, bouche et silhouette.</p>
         </article>
         <article class="card">
-          <h3 data-i18n="feat2Title">🎴 Carte Collector 9:16</h3>
-          <p data-i18n="feat2Desc">Prénom fusionné automatiquement, puissance Scouter (« PLUS DE 9 000 ! »), attaque spéciale absurde et faiblesse critique prêts à partager en story.</p>
+          <span class="step-num">2</span>
+          <h3 data-i18n="step2Title">Réussis « FUUU... SION... HA ! »</h3>
+          <p data-i18n="step2Desc">Verrouille les deux sphères de Ki dans l'anneau d'or sur 3 temps accélérés : vise 90 %+ pour débloquer la rareté UR Cosmique, ou rate ton coup pour une fusion comique !</p>
         </article>
         <article class="card">
-          <h3 data-i18n="feat3Title">🏆 Panthéon &amp; Arène de Clash</h3>
-          <p data-i18n="feat3Desc">Sauvegarde tes meilleures créations localement et fais-les s'affronter dans un combat narratif absurde en 3 manches.</p>
+          <span class="step-num">3</span>
+          <h3 data-i18n="step3Title">Studio, Carte 9:16 &amp; Clash</h3>
+          <p data-i18n="step3Desc">Change d'aura, active le filtre Manga IA ou le Viseur Scouter, exporte la carte collector 1080×1920 et fais combattre tes fusions dans l'Arène de Clash en 3 manches !</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="privacy-tech" class="section shell">
+      <div class="section-header">
+        <h2 class="section-title" data-i18n="techTitle">Architecture 100 % Locale &amp; Transparente</h2>
+        <p class="section-sub" data-i18n="techSub">Aucune promesse en l'air : toute l'IA tourne directement sur ton appareil.</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <h3 data-i18n="tech1Title">🔒 Zéro serveur photo &amp; zéro sauvegarde cloud</h3>
+          <p data-i18n="tech1Desc">ML Kit Face Mesh (468 pts), ML Kit Selfie Segmentation et White-box CartoonGAN (TensorFlow Lite) s'exécutent localement sur Android. La sauvegarde cloud Android (allowBackup) est désactivée et aucune permission téléphone/stockage superflue n'est demandée.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="tech2Title">⚔️ Moteur de jeu déterministe 7 langues</h3>
+          <p data-i18n="tech2Desc">Raretés strictement monotones, 4 archétypes tactiques (Artilleur de Ki, Tank du Canapé, Éclair des Snacks, Farceur du Chaos) et Arène de Clash en 3 manches animées avec jauges de PV et palmarès V/D.</p>
         </article>
       </div>
     </section>
   </main>
 
   <footer>
-    <div class="shell">
-      <span data-i18n="footerCopy">Ki-Fusion (com.kifusion.fusion_app) — Traitement photo 100 % local.</span>
-      · <a href="./privacy.html" data-i18n="navPrivacy">Confidentialité</a>
+    <div class="shell footer-inner">
+      <span data-i18n="footerCopy">Ki-Fusion (com.kifusion.fusion_app) — Studio de fusion photo 100 % local.</span>
+      <div class="footer-links">
+        <a href="./privacy.html" data-i18n="navPrivacy">Confidentialité</a>
+        <a href="./app-ads.txt">app-ads.txt</a>
+        <a href="https://play.google.com/store/apps/details?id=com.kifusion.fusion_app" target="_blank" rel="noopener noreferrer">Google Play</a>
+      </div>
     </div>
   </footer>
+
   <script src="./site.js"></script>
 </body>
 </html>

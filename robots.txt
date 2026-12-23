@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vince427.github.io/kifusion-site/sitemap.xml
